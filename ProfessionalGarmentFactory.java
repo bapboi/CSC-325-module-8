@@ -1,3 +1,4 @@
+// garment factory implementation to create professional clothes
 public class ProfessionalGarmentFactory implements GarmentFactory {
   @Override
   public Top createTop() {

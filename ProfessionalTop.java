@@ -1,3 +1,4 @@
+// professional implementation of top
 public class ProfessionalTop implements Top {
   @Override
   public void wear() {

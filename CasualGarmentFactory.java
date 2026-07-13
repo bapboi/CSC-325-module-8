@@ -1,3 +1,4 @@
+// garment factory to create casual clothes
 public class CasualGarmentFactory implements GarmentFactory {
   @Override
   public Top createTop() {

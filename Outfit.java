@@ -1,3 +1,4 @@
+// outfit class to create a matching instance of a family
 public class Outfit {
   private Top top;
   private Pants pants;

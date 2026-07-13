@@ -1,3 +1,4 @@
+// professional implementation of shoes
 public class ProfessionalShoes implements Shoes {
   @Override
   public void wear() {

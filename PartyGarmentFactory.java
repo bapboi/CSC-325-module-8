@@ -1,3 +1,4 @@
+// party implementation of garment factory
 public class PartyGarmentFactory implements GarmentFactory {
   @Override
   public Top createTop() {

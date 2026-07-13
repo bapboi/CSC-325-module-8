@@ -1,3 +1,4 @@
+// party implementation of shoes
 public class PartyShoes implements Shoes {
   @Override
   public void wear() {
